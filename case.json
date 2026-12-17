@@ -1,0 +1,20 @@
+[
+  "Order fulfilment and collections",
+  "Apply an order credit check before stock release. Allocate cash against the gross invoice, then identify overdue exposure and overpayments.",
+  [
+    "quantity",
+    "available",
+    "price",
+    "credit_limit",
+    "paid",
+    "days_past_due"
+  ],
+  [
+    12,
+    20,
+    100,
+    2000,
+    500,
+    15
+  ]
+]
